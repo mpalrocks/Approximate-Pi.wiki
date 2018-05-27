@@ -4,7 +4,7 @@ There are a couple different ways of estimating π.Today I will approximate the 
 
 Step 1:
 I will draw a circle of radious r and a square of side length 2r as shown below-->
-![](https://imgur.com/a/qmCq4Xw)
+<blockquote class="imgur-embed-pub" lang="en" data-id="a/qmCq4Xw"><a href="//imgur.com/qmCq4Xw"></a></blockquote><script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>
 
 Step 2:
 let the area of circle be A(circ) and that of the square be A(sq). Now,
